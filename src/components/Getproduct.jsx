@@ -3,8 +3,8 @@ import React, { useState, useEffect, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import Carousel from './Carousel'
 import Footer from './Footer'
-import { FaSearch, FaHeart, FaRegHeart, FaChevronDown } from "react-icons/fa"
-import { HiMenuAlt3, HiX } from "react-icons/hi"
+import { FaSearch, FaHeart, FaRegHeart } from "react-icons/fa"
+// import { HiMenuAlt3, HiX } from "react-icons/hi"
 import { RiCarLine, RiSpeedUpLine, RiShieldCheckLine } from "react-icons/ri"
 
 /* ─── CSS injected once ─────────────────────────────────────── */
@@ -591,11 +591,11 @@ const Getproduct = () => {
           <Link to="/">Home</Link>
           <Link to="/addproduct">Add Vehicle</Link>
           <Link to="/aboutus">About</Link>
-          <Link to="/Contactus">Contact</Link>
-          <Link to="/Financing">Financing</Link>
+          <Link to="/contactus">Contact</Link>
+          <Link to="/financing">Financing</Link>
         </div>
 
-        <button className="ae-nav-btn" onClick={() => navigate("/Signup")}>
+        <button className="ae-nav-btn" onClick={() => navigate("/signup")}>
           Create Account
         </button>
       </nav>
@@ -710,7 +710,7 @@ const Getproduct = () => {
                   </button>
                   <button
                     className="ae-btn-secondary"
-                    onClick={() => navigate("/Viewdetails", { state: { singleproduct: p } })}
+                    onClick={() => navigate("/viewdetails", { state: { singleproduct: p } })}
                   >
                     View Specs
                   </button>

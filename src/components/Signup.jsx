@@ -584,7 +584,7 @@ const Signup = () => {
 
               <p className="signin-prompt">
                 Already have an account?{' '}
-                <Link to="/Signin" className="signin-link">Sign in</Link>
+                <Link to="/signin" className="signin-link">Sign in</Link>
               </p>
 
             </form>

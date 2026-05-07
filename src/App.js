@@ -6,8 +6,8 @@ import {
   BrowserRouter,
   Routes,
   Route,
-  Link,
-  useNavigate
+
+  
 } from 'react-router-dom';
 
 import Signup from './components/Signup';
@@ -21,7 +21,7 @@ import ContactMe from './components/Contact';
 import FinancingForm from './components/Financing';
 
 function App() {
-  const navigate = useNavigate();
+ // const navigate = useNavigate();
 
   return (
     <div className="App body">
@@ -31,14 +31,15 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Getproduct />} />
-        <Route path="/Signup" element={<Signup />} />
-        <Route path="/Signin" element={<Signin />} />
+        <Route path="/signup" element={<Signup />} />
+        <Route path="/signin" element={<Signin />} />
         <Route path="/addproduct" element={<Addproduct />} />
         <Route path="/makepayment" element={<Makepayment />} />
-        <Route path="/Viewdetails" element={<Viewdetails />} />
-        <Route path='/Aboutus' element= {<AboutUs/>} />
-        <Route path='/Contactus' element ={<ContactMe/>} />
-        <Route path='/Financing' element={<FinancingForm/>}/>
+        <Route path="/viewdetails" element={<Viewdetails />} />
+        <Route path='/aboutus' element={<AboutUs />} />
+        <Route path='/contactus' element={<ContactMe />} />
+        <Route path='/financing' element={<FinancingForm />} />
+        <Route path="*" element={<Getproduct />} />
       </Routes>
     </div>
   );
@@ -46,7 +47,7 @@ function App() {
 
 function MainApp() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={process.env.PUBLIC_URL}>
       <App />
     </BrowserRouter>
   );

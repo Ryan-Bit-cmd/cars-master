@@ -457,7 +457,7 @@ const [form, setForm] = useState({ firstName: "", lastName: "", email: "", topic
               <p className="cm-channels-label">Or reach out directly</p>
               <div className="cm-channels">
                 {channels.map(({ label, handle, Icon }) => (
-                  <a key={label} className="cm-channel" href="#">
+                  <a key={label} className="cm-channel" href="https://github.com/Ryan-Bit-cmd" target="_blank" rel="noopener noreferrer">
                     <div className="cm-channel-icon"><Icon /></div>
                     <div>
                       <p className="cm-channel-name">{label}</p>

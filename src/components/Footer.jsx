@@ -6,7 +6,7 @@ function Footer() {
   useEffect(() => {
     setShow(true); // trigger animation on load
   }, []);
-  const e = { preventDefault: () => {} };
+ 
 
   return (
     <footer className={`footer ${show ? "show" : ""}`}>
