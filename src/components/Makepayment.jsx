@@ -5,7 +5,7 @@ import { useLocation, useNavigate } from 'react-router-dom'
 const Makepayment = () => {
   const { singleproduct } = useLocation().state || {}
   const navigate = useNavigate()
-  const imagepath = "http://ryankifaru.alwaysdata.net/static/images/"
+  const imagepath = "https://ryankifaru.alwaysdata.net/static/images/"
 
   const [phone, setPhone] = useState("")
   const [loading, setLoading] = useState("")
@@ -23,7 +23,7 @@ const Makepayment = () => {
     formdata.append("amount", singleproduct.product_cost)
 
     try {
-      const response = await axios.post("http://ryankifaru.alwaysdata.net/api/mpesa_payment", formdata)
+      const response = await axios.post("https://ryankifaru.alwaysdata.net/api/mpesa_payment", formdata)
       setSuccess(response.data.message)
       setLoading("")
     } catch (err) {

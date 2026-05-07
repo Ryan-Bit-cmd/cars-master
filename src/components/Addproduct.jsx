@@ -44,7 +44,7 @@ const Addproduct = () => {
     formdata.append("product_photo", product_photo)
 
     try {
-      const response = await axios.post("http://ryankifaru.alwaysdata.net/api/add_product", formdata)
+      const response = await axios.post("https://ryankifaru.alwaysdata.net/api/add_product", formdata)
       setSuccess(response.data.message)
       setLoading("")
     } catch (err) {

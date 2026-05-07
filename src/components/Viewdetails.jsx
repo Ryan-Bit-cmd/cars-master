@@ -410,7 +410,7 @@ const css = `
 const Viewdetails = () => {
   const { singleproduct } = useLocation().state || {}
   const navigate = useNavigate()
-  const imagepath = "http://ryankifaru.alwaysdata.net/static/images/"
+  const imagepath = "https://ryankifaru.alwaysdata.net/static/images/"
 
   const [phone, setPhone]     = useState("")
   const [loading, setLoading] = useState("")

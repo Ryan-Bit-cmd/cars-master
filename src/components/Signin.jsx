@@ -22,7 +22,7 @@ const Signin = () => {
     setSuccess('')
     try {
       const response = await axios.post(
-        'http://ryankifaru.alwaysdata.net/api/signin',
+        'https://ryankifaru.alwaysdata.net/api/signin',
         { email, password }
       )
       setSuccess(response.data.message || 'Welcome back! Redirecting...')

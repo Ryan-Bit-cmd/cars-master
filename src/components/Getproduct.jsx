@@ -558,7 +558,7 @@ const Getproduct = () => {
   const getproducts = async () => {
     setLoading(true)
     try {
-      const { data } = await axios.get("http://ryankifaru.alwaysdata.net/api/getproducts")
+      const { data } = await axios.get("https://ryankifaru.alwaysdata.net/api/getproducts")
       setProducts(data)
     } catch (e) {
       setError(e.message)
@@ -569,7 +569,7 @@ const Getproduct = () => {
 
   useEffect(() => { getproducts() }, [])
 
-  const imagepath = "http://ryankifaru.alwaysdata.net/static/images/"
+  const imagepath = "https://ryankifaru.alwaysdata.net/static/images/"
 
   const filter_products = products.filter(p =>
     p.product_name.toLowerCase().includes(search.toLowerCase())

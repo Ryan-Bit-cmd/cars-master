@@ -24,6 +24,7 @@ function App() {
  // const navigate = useNavigate();
 
   return (
+    <BrowserRouter>
     <div className="App body">
       <header className="App-header">
        
@@ -42,15 +43,10 @@ function App() {
         <Route path="*" element={<Getproduct />} />
       </Routes>
     </div>
+     </BrowserRouter>
   );
 }
 
-function MainApp() {
-  return (
-    <BrowserRouter basename={process.env.PUBLIC_URL}>
-      <App />
-    </BrowserRouter>
-  );
-}
 
-export default MainApp;
+
+export default App;

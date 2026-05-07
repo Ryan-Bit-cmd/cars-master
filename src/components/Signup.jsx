@@ -55,7 +55,7 @@ const Signup = () => {
     formdata.append("password", password)
     formdata.append("phone", phone)
     try {
-      const response = await axios.post("http://ryankifaru.alwaysdata.net/api/signup", formdata)
+      const response = await axios.post("https://ryankifaru.alwaysdata.net/api/signup", formdata)
       setSuccess(response.data.message)
     } catch (err) {
       setError(err.message)
